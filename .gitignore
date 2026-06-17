@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+vectorstore/
+*.pyc
+*.pyo
+*.pyd
+env/
+.env
+*.sqlite3
